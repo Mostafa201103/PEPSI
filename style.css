@@ -1,0 +1,111 @@
+* { 
+    padding : 0;
+    margin : 0;
+    box-sizing : border-box;
+}   
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #ffffff;
+}
+
+.container {
+    margin: 0 7rem;
+    height: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+} 
+
+ul {
+    list-style: none;
+}
+
+#home {
+    height: 100vh;
+    background: #0162be;
+    color: white;
+}
+
+    
+nav {
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    padding: 25px 0;
+
+}
+
+nav .Logo {
+    width: 50px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+}
+
+nav ul a {
+    color: white;
+    padding: 20px;
+}
+
+#home .content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70vh;
+}
+
+#home .img {
+    width: 240px;
+    height: auto;
+}
+
+#home .contant .contect-text h1 {
+    font-size: 40px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+#home .contant .contect-text h1 span {
+        font-size: 70px;
+}
+
+#home .contant .contect-text h1 p {
+    font-weight: 300;
+    margin-bottom: 30px;
+    line-height: 1.6;
+    width: 60%;
+}
+
+.btn {
+    font-size: 14px;
+    padding: 2px 5px;
+    background-color: #ffffff;
+    border-radius: 30px;
+    color: black;
+}
+.btn:hover {
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+.SOCIAL {
+    margin-left: 3rem;
+}
+
+.SOCIAL i {
+    font-size: 50px;
+    margin: 10px 0 ;
+    color: white;
+}
+ 
+.pepsi-can {
+    display: block;
+    width: 150px;
+    margin: auto;
+}
